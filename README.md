@@ -15,12 +15,17 @@ Most of my work is hands-on: real code, clear patterns, and tested setups using 
 
 ### Career
 
-- **roadsurfer** (Mobility) · 2026 - now · Damage Costs · Repairs · AI Agents
+- **Grupo Kutxabank** (Digital Banking) · 2027 - now · Insurance
+- **roadsurfer** (MobilityTech) · 2026 · Damage Costs · Repairs · AI Agents · AI & Automation Taskforce
 - **Factorial** (FinTech) · 2025 - 2026 · Spend tools · Cards · Integrations
-- **Libere** (Hospitality) · 2023 - 2025 · Stay Experience · Process Automation
-- **Lookiero** (Fashion) · 2020 - 2023 · AI Personalization · Inventory · Payments
+- **Libere** (HospitalityTech) · 2023 - 2025 · Stay Experience · Process Automation
+- **Lookiero** (FashionTech) · 2020 - 2023 · AI Personalization · Inventory · Payments
+
+### Building
+
+- **Kuadi** (RestaurantTech) · Cofounder · 2026 - now · Smart software for restaurants
 
 ### Let's connect
 
-- 💼 [LinkedIn](https://linkedin.com/in/mikelarregui)
+- 💼 [LinkedIn](https://linkedin.com/in/mikarregui)
 - 🌐 [Website](https://www.mikarregui.com/)
